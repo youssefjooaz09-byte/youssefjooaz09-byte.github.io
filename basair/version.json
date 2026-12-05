@@ -1,18 +1,18 @@
 {
-  "versionName": "1.4.5",
-  "versionCode": 13,
+  "versionName": "1.4.6",
+  "versionCode": 14,
   "date": "2026-12-05",
-  "sizeBytes": 49430654,
+  "sizeBytes": 40421335,
   "downloadUrl": "https://youssefjooaz09-byte.github.io/basair/basair-latest.apk",
-  "archiveUrl": "https://youssefjooaz09-byte.github.io/basair/releases/v1.4.5/basair.apk",
+  "archiveUrl": "https://youssefjooaz09-byte.github.io/basair/releases/v1.4.6/basair.apk",
   "notes": [
     "تصميم رئيسي جديد بهوية بصائر",
     "شريط تنقل من 4 تبويبات",
     "إشعار التحديث",
     "شريط الصوت",
     "راديو أسرع",
-    "مواقيت الصلاة بالضغط وأيقونة صوت الأذان",
-    "٨ أصوات أذان منها الحرم المكي والمسجد النبوي والحسن الثاني",
-    "دروس الشيوخ: أمجد سمير وسمير مصطفى والغليظ"
+    "مواقيت الصلاة وصوت الأذان",
+    "٨ أصوات أذان",
+    "حجم أصغر للتطبيق"
   ]
 }
