@@ -1,13 +1,15 @@
 {
-  "versionName": "1.0.0",
-  "versionCode": 1,
+  "versionName": "1.0.2",
+  "versionCode": 3,
   "date": "2026-12-05",
-  "sizeBytes": 42921970,
+  "sizeBytes": 43053502,
   "downloadUrl": "https://youssefjooaz09-byte.github.io/basair/basair-latest.apk",
-  "archiveUrl": "https://youssefjooaz09-byte.github.io/basair/releases/v1.0.0/basair.apk",
+  "archiveUrl": "https://youssefjooaz09-byte.github.io/basair/releases/v1.0.2/basair.apk",
   "notes": [
-    "الإصدار الأول: القرآن والتلاوات والأذكار والدروس والكتب",
-    "إشعارات مواعيد الصلاة والصلاة على النبي",
-    "إصلاح الإقلاع"
+    "إصلاح ظهور القراء",
+    "إصلاح تشغيل إذاعة القرآن والحلقات والقصص والتسجيلات",
+    "صانع فيديو بمدد أطول وخيارات أكثر",
+    "صوت الصلاة على النبي، ورابط صانع الفيديو ورابط الموقع في «عن التطبيق»",
+    "إزالة نصوص مؤقتة"
   ]
 }
