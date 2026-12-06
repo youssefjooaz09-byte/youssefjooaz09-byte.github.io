@@ -1,5 +1,16 @@
 [
   {
+    "versionName": "1.7.1",
+    "versionCode": 20,
+    "date": "2026-12-06",
+    "sizeBytes": 61075624,
+    "url": "releases/v1.7.1/basair.apk",
+    "notes": [
+      "إصلاح تشغيل صوت قصص الأنبياء داخل التطبيق",
+      "٨٩ قارئًا مثل الموقع"
+    ]
+  },
+  {
     "versionName": "1.7.0",
     "versionCode": 19,
     "date": "2026-12-06",

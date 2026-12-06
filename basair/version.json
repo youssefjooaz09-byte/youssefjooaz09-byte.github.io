@@ -1,12 +1,12 @@
 {
-  "versionName": "1.7.0",
-  "versionCode": 19,
+  "versionName": "1.7.1",
+  "versionCode": 20,
   "date": "2026-12-06",
   "sizeBytes": 61075624,
   "downloadUrl": "https://youssefjooaz09-byte.github.io/basair/basair-latest.apk",
-  "archiveUrl": "https://youssefjooaz09-byte.github.io/basair/releases/v1.7.0/basair.apk",
+  "archiveUrl": "https://youssefjooaz09-byte.github.io/basair/releases/v1.7.1/basair.apk",
   "notes": [
-    "٨٩ قارئًا مثل الموقع",
-    "شاشة قصص الأنبياء بالراوي: ٧ حكايات و٢٢ جزءًا والصوت مضمّن يعمل بدون إنترنت"
+    "إصلاح تشغيل صوت قصص الأنبياء داخل التطبيق",
+    "٨٩ قارئًا مثل الموقع"
   ]
 }
