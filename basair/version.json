@@ -1,15 +1,13 @@
 {
-  "versionName": "1.5.0",
-  "versionCode": 16,
+  "versionName": "1.6.0",
+  "versionCode": 17,
   "date": "2026-12-06",
-  "sizeBytes": 46414443,
+  "sizeBytes": 46562768,
   "downloadUrl": "https://youssefjooaz09-byte.github.io/basair/basair-latest.apk",
-  "archiveUrl": "https://youssefjooaz09-byte.github.io/basair/releases/v1.5.0/basair.apk",
+  "archiveUrl": "https://youssefjooaz09-byte.github.io/basair/releases/v1.6.0/basair.apk",
   "notes": [
-    "هوية جديدة: باليتة خشبي ورملي على كل الشاشات",
-    "شعار عاجي أحادي اللون في الهيدر وشاشة الإقلاع وأيقونة التطبيق",
-    "تصميم رئيسي جديد",
-    "شريط تنقل من 4 تبويبات",
+    "تصميم كامل جديد: كريمي وأخضر إسلامي وذهبي",
+    "الرئيسية والمواقيت والمكتبة والقارئ وشريط التنقل الجديد",
     "مواقيت الصلاة وصوت الأذان",
     "٨ أصوات أذان",
     "دروس الشيوخ: أمجد سمير وسمير مصطفى والغليظ"
