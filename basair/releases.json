@@ -1,5 +1,16 @@
 [
   {
+    "versionName": "1.6.1",
+    "versionCode": 18,
+    "date": "2026-12-06",
+    "sizeBytes": 46380066,
+    "url": "releases/v1.6.1/basair.apk",
+    "notes": [
+      "التصميم الجديد واسم «مَآب»",
+      "تحسينات الهيدر والأيقونات"
+    ]
+  },
+  {
     "versionName": "1.6.0",
     "versionCode": 17,
     "date": "2026-12-06",
